@@ -1,6 +1,6 @@
-#include "toBinary.hpp"
-
 #include <stdexcept>
+
+#include "toBinary.hpp"
 
 namespace Converter {
 std::vector<int> ToBinary(const int n) {
